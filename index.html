@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Página Pessoal - Eduardo Fonseca</title>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<header>
+<h1 tabindex="0">Eduardo Fonseca</h1>
+<h2 tabindex="0">Curso de Análise e Desenvolvimento de Sistemas — Disciplina de Desenvolvimento de Sistemas Web 1</h2>
+<hr/>
+</header><main><section class="interesses">
+<h3 tabindex="0">Meus interesses</h3>
+<ul>
+<li tabindex="0">Cloud Computing</li>
+<li tabindex="0">Jogos</li>
+<li tabindex="0">Animes</li>
+</ul>
+</section><section class="apresentacao">
+<h3 tabindex="0">Sobre mim</h3>
+<p tabindex="0">
+            Olá! Sou estudante do curso de Análise e Desenvolvimento de Sistemas e tenho interesse por tecnologia, computação em nuvem e aprendizado contínuo.      
+             Gosto bastante de AWS e tenho interesse em aprender mais sobre serviços e soluções de cloud computing. 
+             Esta página foi criada como parte de uma atividade da disciplina, com o objetivo de praticar os conceitos básicos de HTML5.
+
+        </p>
+<img alt="Foto ilustrativa de perfil" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwaO_4gybIlb38RHqMUhFMhvPk8_nfuZW3J41SS_ZtSPvJe9aM1N6uDdY&amp;s=10"/>
+</section><section class="tabela">
+<table>
+<caption>Musicas Favoritas</caption>
+<thead>
+<tr>
+<th tabindex="0">Nome</th>
+<th tabindex="0">Gênero</th>
+<th tabindex="0">Autor</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td tabindex="0">Fly To The Moon</td>
+<td tabindex="0">Jazz</td>
+<td tabindex="0">Frank Sinatra</td>
+</tr>
+<tr>
+<td tabindex="0">Best Part</td>
+<td tabindex="0">R&amp;B</td>
+<td tabindex="0">Daniel Caesar</td>
+</tr>
+<tr>
+<td tabindex="0">Risk It All</td>
+<td tabindex="0">Pop</td>
+<td tabindex="0">Bruno Mars</td>
+</tr>
+</tbody>
+</table>
+</section><section class="hobbies">
+<h3 tabindex="0">Meus hobbies (em ordem de preferência)</h3>
+<ol>
+<li tabindex="0">Dormir</li>
+<li tabindex="0">Jogar Videogame</li>
+<li tabindex="0">Musculação</li>
+</ol>
+</section><section class="links">
+<h3 tabindex="0">Links úteis</h3>
+<p class="links" tabindex="0">
+<a href="https://aws.amazon.com/pt/" rel="noopener noreferrer" target="_blank">
+                Portal de Serviços da AWS
+            </a>
+<a href="http://buscatextual.cnpq.br/buscatextual/busca.do" rel="noopener noreferrer" target="_blank">
+<img alt="Ir para busca de Currículo Lattes" class="lattes-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_curriculo_lattes.png/320px-Logo_curriculo_lattes.png"/>
+</a>
+</p>
+<!-- Formulário -->
+<h2 tabindex="0">Formulário de contato</h2>
+<form action="#" method="POST" id="formContato">
+<label for="nome" tabindex="0">Nome:</label><br/>
+<input id="nome" name="nome" type="text" required/><br/><br/>
+<label for="email" tabindex="0">E-mail:</label><br/>
+<input id="email" name="email" type="email" required/><br/><br/>
+<p tabindex="0">Selecione seus interesses:</p>
+<div class="form-opcoes">
+<div>
+<input id="tecnologia" name="interesses" type="checkbox" value="tecnologia"/>
+<label for="tecnologia" tabindex="0">Tecnologia</label>
+</div>
+<div>
+<input id="programacao" name="interesses" type="checkbox" value="programacao"/>
+<label for="programacao" tabindex="0">Programação</label>
+</div>
+<div>
+<input id="jogos" name="interesses" type="checkbox" value="jogos"/>
+<label for="jogos" tabindex="0">Jogos</label>
+</div>
+</div>
+<p tabindex="0">Como conheceu esta página?</p>
+<div class="form-opcoes">
+<div>
+<input id="internet" name="origem" type="radio" value="internet" required/>
+<label for="internet" tabindex="0">Internet</label>
+</div>
+<div>
+<input id="faculdade" name="origem" type="radio" value="faculdade"/>
+<label for="faculdade" tabindex="0">Faculdade</label>
+</div>
+<div>
+<input id="amigos" name="origem" type="radio" value="amigos"/>
+<label for="amigos" tabindex="0">Amigos</label>
+</div>
+</div>
+<label for="senha" tabindex="0">Senha:</label><br/>
+<input id="senha" name="senha" type="password" required/><br/><br/>
+<label for="confirmacao" tabindex="0">Confirmar senha:</label><br/>
+<input id="confirmacao" name="confirmacao" type="password" required/><br/><br/>
+<label for="mensagem" tabindex="0">Mensagem:</label><br/>
+<textarea cols="40" id="mensagem" name="mensagem" rows="5" placeholder="Digite sua mensagem aqui..."></textarea>
+<br/><br/>
+<div class="form-botoes">
+<input type="reset" value="Limpar"/>
+<input type="submit" value="Enviar"/>
+</div>
+</form>
+
+</section>
+
+<section class="testes">
+<h3 tabindex="0">Testes de JavaScript</h3>
+
+<p id="teste">Texto que será alterado</p>
+<button type="button" onclick="myFunction()">Alterar parágrafo</button>
+
+<p id="demo"></p>
+<button type="button" onclick="mudarDemo()">Mudar texto acima</button>
+
+<p><img id="imagem" src="https://sm.ign.com/t/ign_br/tv/d/demon-slay/demon-slayer_ftec.1200.jpg" width="300" alt="Imagem de Demon Slayer"></p>
+<button type="button" onclick="alterarImagem()">Alterar imagem</button>
+
+<p></p>
+<div class="form-botoes">
+<button type="button" onclick="document.write(myFunction2())">Aperte-me</button>
+<button type="button" onclick="mostrarAlerta()">Mostrar alerta</button>
+<button type="button" onclick="imprimirPagina()">Tirar print</button>
+</div>
+</section>
+
+<section class="json">
+<h3 tabindex="0">JSON</h3>
+<p>Preencha o formulário de contato e clique em "Gerar JSON".</p>
+
+<label for="arquivoJSON" tabindex="0">Carregar arquivo JSON:</label><br>
+<input type="file" id="arquivoJSON" accept=".json,application/json" onchange="carregarJSON(event)">
+<br><br>
+
+<textarea id="json" rows="8"></textarea>
+
+<div class="form-botoes">
+<button type="button" onclick="gerarJSON()">Gerar JSON</button>
+<button type="button" onclick="converterJSON()">Converter JSON em objeto</button>
+<button type="button" onclick="baixarJSON()">Baixar JSON</button>
+</div>
+
+<pre id="resultado" class="saida"></pre>
+</section>
+</main>
+
+<script src="script.js"></script>
+
+<!-- VLibras -->
+<div vw class="enabled">
+<div vw-access-button class="active"></div>
+<div vw-plugin-wrapper>
+<div class="vw-plugin-top-wrapper"></div>
+</div>
+</div>
+<script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+<script>
+    new window.VLibras.Widget('https://vlibras.gov.br/app');
+</script>
+
+
+
+
+
+
+</body>
+</html>
